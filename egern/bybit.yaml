@@ -1,0 +1,32 @@
+# Bybit - Egern native rule set
+# 2026-12-08: GeoSite upstream + official regional API documentation
+# Tracking-only domains intentionally excluded.
+domain_suffix_set:
+  - byabcde.com
+  - byapis.com
+  - byapps.net
+  - bybdc6.com
+  - bybit-global.com
+  - bybit.biz
+  - bybit.cloud
+  - bybit.com
+  - bybit.eu
+  - bybit.kz
+  - bybit.org
+  - bybitglobal.com
+  - bycbe.com
+  - bycsi.com
+  - byd3c3.com
+  - bymj.io
+  - bytick.com
+  - wsot2022.com
+  # Regional API endpoints documented by Bybit
+  - bybit.tr
+  - bybit.ae
+  - bybit.id
+  - bybitgeorgia.ge
+  - manepa.jp
+  - spark-fintech.com
+domain_set:
+  - bybit-exchange.github.io
+  - bybit.ada.support
