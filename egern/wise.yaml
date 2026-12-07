@@ -1,0 +1,19 @@
+# Wise - Egern native rule set
+# 2026-12-08: Official domains, sandbox, short links, observed web CDN
+# No generic third-party CDN or tracking suffixes.
+domain_suffix_set:
+  - wise.com
+  - transferwise.com
+  - wi.se
+  - wise-sandbox.com
+  # Legacy sandbox; migrated in 2026
+  - sandbox.wise.tech
+  - sandbox.transferwise.tech
+domain_set:
+  # CDN host observed on Wise public website, not verified as app-essential
+  - dq8dwmysp7hk1.cloudfront.net
+  # Hosts declared in Wise website Content-Security-Policy, optional
+  - tw-avatar.s3.eu-central-1.amazonaws.com
+  - tw-test-avatar-storage.s3.eu-west-1.amazonaws.com
+  - daw291njkc3ao.cloudfront.net
+  - d2dgj1jjqgsb96.cloudfront.net
