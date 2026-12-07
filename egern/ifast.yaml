@@ -1,0 +1,35 @@
+# iFAST Group / iFAST Global Bank - Egern native rule set
+# 2026-12-08: merged from user-supplied domain lists; live traffic not verified.
+domain_suffix_set:
+  # Global Bank
+  - ifastgb.com
+  # Group / shared services
+  - ifastcorp.com
+  - ifastfinancial.com
+  - ifastfinancial.co.in
+  - ifastfinancial.com.hk
+  - ifastfinancial.com.cn
+  - ifastnetwork.com
+  - ifastfm.com
+  - ifasttv.com
+  - ifastgp.com
+  - ifastgp.com.hk
+  # Investment / FSM ecosystem
+  - fsm.global
+  - fsmone.com
+  - fsmone.com.hk
+  - fsmone.com.my
+  - fundsupermart.com
+  - fundsupermart.com.hk
+  - fundsupermart.co.in
+  # Global Markets
+  - ifastgm.com
+  - ifastgm.com.sg
+  - ifastgm.com.hk
+  - ifastgm.com.my
+  # Other regional services
+  - ifastcapital.com.my
+  - ifastps.com.cn
+  # Shared third-party captcha services; may match unrelated sites.
+  - geetest.com
+  - geevisit.com

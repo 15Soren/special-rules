@@ -6,9 +6,9 @@ domain_suffix_set:
   - transferwise.com
   - wi.se
   - wise-sandbox.com
-  # Legacy sandbox; migrated in 2026
-  - sandbox.wise.tech
-  - sandbox.transferwise.tech
+  # Broader service suffixes from the supplied list (include sandbox hosts).
+  - wise.tech
+  - transferwise.tech
 domain_set:
   # CDN host observed on Wise public website, not verified as app-essential
   - dq8dwmysp7hk1.cloudfront.net

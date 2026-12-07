@@ -12,6 +12,9 @@ domain_suffix_set:
   - bybit.com
   - bybit.eu
   - bybit.kz
+  # Additional regional domains supplied for review; live traffic unverified.
+  - bybit.nl
+  - bybit-tr.com
   - bybit.org
   - bybitglobal.com
   - bycbe.com
